@@ -7,6 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of SnapWindows</description>
     <language>en</language>
     <item>
+      <title>SnapWindows 1.13.8</title>
+      <pubDate>Sat, 14 Nov 2026 14:44:24 GMT</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>1.13.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**⌃⌥G with background tabs and hidden apps on other Desktops.** ⌃⌥G now tells which Desktop a background tab (Terminal's, Finder's) or a hidden app's window is on, so a group with such a window on another Desktop comes back without taking you there.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/SnapWindows-releases/releases/download/v1.13.8/SnapWindows-1.13.8.zip" length="1998444" type="application/octet-stream" sparkle:edSignature="Q44Rnrry2F2cLifYR53NMFQX8b9lPOq9dmsE0tTb76resrn+DLGo04yZjjXhw3G7lL909oiGIg7eOXvz9EDUAA=="/>
+    </item>
+    <item>
       <title>SnapWindows 1.13.7</title>
       <pubDate>Sat, 14 Nov 2026 05:08:17 GMT</pubDate>
       <sparkle:version>26</sparkle:version>
@@ -108,6 +118,6 @@ You can switch this off in **Settings > General** ("Resize browsers and web apps
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ejHMCgOqrBJXiZu1/bgrMbmNrF2zIIKnDpi8YcqjDABGjGX2U9QqUbS2KSZ3MsoCOdWM6hMBFyPEZC5lB62hDQ==
-length: 10628
+edSignature: YT224OX+o1uyVt2FVE+LvlPqcSMC6jIYfcnr5KE7WS5EdBY5wlGR+gTVuApHZCZq1qIfJvgKdBVjPm24R5ReCQ==
+length: 11547
 -->
