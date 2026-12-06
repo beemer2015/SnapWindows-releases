@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of SnapWindows</description>
     <language>en</language>
     <item>
+      <title>SnapWindows 1.14.0</title>
+      <pubDate>Sun, 06 Dec 2026 06:22:07 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**Redo, move the edge, swap and put back.** ⌃⌥⇧Z redoes what ⌃⌥Z undid. ⌃⌥⌘← and ⌃⌥⌘→ move the edge of the window you are in a twelfth of the screen, and the windows of its snap group follow; a window in no group moves its edge on its own (windows already side by side when SnapWindows starts are in no group). ⌃⌥X swaps two windows. In the ⌃⌥G list, **Put back** (⇧⌫) ends a group and puts its windows back where they were before you snapped them.
+
+- **Let an app keep its keys**: in Settings > Apps, tick the shortcuts an app keeps for itself, such as Safari's ⌥⌘← and ⌥⌘→ for switching tabs. While that app is in front, they reach it.
+- **Hide an app from the Dock**: switch it on in Settings > General, then click the Dock icon of the app you are using to hide it.
+- **Snaps start sooner**, and an app that keeps its own size (Weather, WhatsApp) glides from half to half without a jump.
+- Every new shortcut can be changed in Settings and is listed with ⌃⌥/.
+- **Smoother lists**: in the ⌃⌥G and ⌃⌥L lists the highlight fades from row to row, and a group you ungroup fades out while the others slide up. Nothing waits for it.
+- **Two small cues**: a ring fades around a window where it has just landed, and a bar pulses along an edge that ⌃⌥⌘ + an arrow cannot move. Nothing waits for either, and both are off with animations off.
+- **A new app icon.**
+]]></description>
+      <enclosure url="https://github.com/beemer2015/SnapWindows-releases/releases/download/v1.14.0/SnapWindows-1.14.0.zip" length="2363957" type="application/octet-stream" sparkle:edSignature="ngJjH+AEcA99XatCaMP24jX704GyU9H6VRVc8CJfuoHjAuUc/E/0WMgEPVeyhydc3JgXSx0EY2D9sKTlaNzwDQ=="/>
+    </item>
+    <item>
       <title>SnapWindows 1.13.8</title>
       <pubDate>Sat, 14 Nov 2026 14:44:24 GMT</pubDate>
       <sparkle:version>27</sparkle:version>
@@ -118,6 +136,6 @@ You can switch this off in **Settings > General** ("Resize browsers and web apps
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YT224OX+o1uyVt2FVE+LvlPqcSMC6jIYfcnr5KE7WS5EdBY5wlGR+gTVuApHZCZq1qIfJvgKdBVjPm24R5ReCQ==
-length: 11547
+edSignature: LIiTq+gujzcAIxfGz+RMsdA5Xo/GNf1cUpTUAJdIF3Pm2ayXsGATL8EzEADQFWZYfq2yQ0nE1me7TwXCGmEKDQ==
+length: 13633
 -->
