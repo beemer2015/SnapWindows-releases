@@ -7,6 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>New versions of SnapWindows</description>
     <language>en</language>
     <item>
+      <title>SnapWindows 1.15.0</title>
+      <pubDate>Mon, 07 Dec 2026 02:56:57 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**Layouts from the notch (off until you switch it on).** Switch it on in Settings > General > "Show layouts when dragging a window to the notch". Then drag a window by its title bar up to the notch (the top centre of a display without one) and a panel of layouts opens out of it. Drop the window on a part of a layout and it goes there; Snap Assist then offers your other windows for the rest of that layout.
+
+- The part under the pointer lights up and the usual preview shows where the window will go.
+- Esc, or dragging away from the panel, closes it and nothing moves.
+- The rest of the top edge still maximizes, and macOS still opens Mission Control on a hard push against the top.
+- A part the window cannot fit is greyed out.
+]]></description>
+      <enclosure url="https://github.com/beemer2015/SnapWindows-releases/releases/download/v1.15.0/SnapWindows-1.15.0.zip" length="2403420" type="application/octet-stream" sparkle:edSignature="TyG96LEgQ9gXACe4IzGiGo1Foi8YksdiM9eaZV2m8ZOIugr/yEPaRX4ni3UQ9bgVY9JdF2o0FUwMMpVkioAfDA=="/>
+    </item>
+    <item>
       <title>SnapWindows 1.14.0</title>
       <pubDate>Sun, 06 Dec 2026 06:22:07 GMT</pubDate>
       <sparkle:version>28</sparkle:version>
@@ -136,6 +151,6 @@ You can switch this off in **Settings > General** ("Resize browsers and web apps
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LIiTq+gujzcAIxfGz+RMsdA5Xo/GNf1cUpTUAJdIF3Pm2ayXsGATL8EzEADQFWZYfq2yQ0nE1me7TwXCGmEKDQ==
-length: 13633
+edSignature: wHhLETLT2YZ+60lr9FT7ZtIAn56KfCnv/TwLP8nA8OAw4bAiT1IJly4r71I8LppEy0ZYzSpLW4/EplLrO2fJDg==
+length: 15026
 -->
